@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sitio Web Portfolio Personal</title>
+  <meta name="description"
+    content="Portfolio personal de Leonardo Gutierrez. Desarrollador Web en formación aprendiendo HTML y CSS." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<script src="app.js"></script>
+<body>
+  <!-- Header con navegación -->
+  <header class="header">
+    <div class="header__container">
+      <div class="header__brand">
+        <h1 class="header__name">Leonardo Gutierrez</h1>
+        <p class="header__tagline">Ingeniero en Sistemas Computacionales</p>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+          </li>
+          <li class="nav__item">
+            <a href="#proyectos" class="nav__link">Proyectos</a>
+          </li>
+          <li class="nav__item">
+            <a href="#habilidades" class="nav__link">Habilidades</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacto" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="hero__container">
+        <h2 class="hero__title">ING. Leonardo Manuel Gutierrez Sanchez</h2>
+        <p class="hero__subtitle">Desarrollador Web en Formación</p>
+        <p class="hero__description">
+          Soy egresado de Ingeniería en Sistemas Computacionales del Tecnológico de México, campus Tláhuac. Actualmente, formo parte del equipo de becarios en IDS, donde me enfoco en perfeccionar mis habilidades en HTML y CSS para crear sitios web que sean tanto funcionales como de gran calidad.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#proyectos" class="button button--primary">Mis Proyectos</a>
+          <a href="#contacto" class="button button--secondary">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section class="about" id="sobre-mi">
+      <div class="about__container">
+        <h2 class="about__title">Sobre Mi...</h2>
+
+        <p class="about__intro">
+          "Soy Ingeniero en Sistemas Computacionales egresado del Tecnológico de México, campus Tláhuac, con un enfoque sólido en el desarrollo de soluciones tecnológicas. Actualmente, me desempeño como becario en IDS Comercial, donde me especializo en el dominio de HTML y CSS para la construcción de interfaces web de alta calidad. Mi objetivo principal es transformar requisitos técnicos en experiencias digitales funcionales y eficientes, reafirmando constantemente mis conocimientos técnicos para cumplir con los estándares de excelencia de la industria."
+        </p>
+
+        <div class="values">
+          <h4 class="values__title">Mis Valores</h4>
+          <ul class="values__list">
+            <li class="values__item">
+              <span class="values__icon">🛡️</span>
+              <strong>Lealtad</strong>
+              <span>Fiel a mi manera de pensar, actuar, creencias y a mi equipo de trabajo</span>
+            </li>
+            <li class="values__item">
+              <span class="values__icon">⚙️</span>
+              <strong>Adaptabilidad</strong>
+              <span>Abierto a nuevos retos y tecnologías</span>
+            </li>
+            <li class="values__item">
+              <span class="values__icon">✅</span>
+              <strong>Responsabilidad</strong>
+              <span>Entregando resultados con calidad</span>
+            </li>
+            <li class="values__item">
+              <span class="values__icon">💡</span>
+              <strong>Creatividad</strong>
+              <span>Buscando soluciones innovadoras</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="projects" id="proyectos">
+      <div class="projects__container">
+        <h2 class="projects__title">Mis Proyectos de Práctica</h2>
+        <p class="projects__description">
+          Cada proyecto representa mi reafirmacion a temas de desarrollo web.
+          Desde páginas simples hasta este proyecto de portfolio completo.
+        </p>
+
+        <div class="projects__grid">
+          <article class="project">
+            <h3 class="project__title">Mi Primer Sitio Web</h3>
+            <p class="project__description">
+              Uno de mis primeros proyectos usando HTML y CSS de acuerdo al Track: Fundamentos del Desarrollo Web. 
+              Una página simple pero bien estructurada.
+            </p>
+
+            <h4 class="project__subtitle">Lo que aprendí:</h4>
+            <ul class="project__learnings">
+              <li>Estructura semántica de HTML</li>
+              <li>Box Model y layout básico</li>
+              <li>Estilos CSS fundamentales</li>
+              <li>Principios básicos de accesibilidad</li>
+              <li>Introducción al diseño responsivo</li>
+            </ul>
+
+            <div class="project__technologies">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="project project--featured">
+            <span class="project__badge">Destacado</span>
+            <h3 class="project__title">Portfolio Personal</h3>
+            <p class="project__description">
+              Este mismo portfolio que estás viendo. Mi proyecto
+              donde aplico todo lo aprendido en Plazti Track: Fundamentos del Desarrollo Web Profesional .
+            </p>
+
+            <h4 class="project__subtitle">Características:</h4>
+            <ul class="project__learnings">
+              <li>HTML semántico y accesible</li>
+              <li>CSS moderno y organizado</li>
+              <li>Diseño responsivo</li>
+            </ul>
+
+            <div class="project__technologies">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3 class="project__title">Página de Blog</h3>
+            <p class="project__description">
+              Un blog simple donde practico la tipografía web y la
+              organización de contenido. Enfocado en la legibilidad y la
+              experiencia de lectura.
+            </p>
+
+            <h4 class="project__subtitle">Enfoque:</h4>
+            <ul class="project__learnings">
+              <li>Tipografía legible</li>
+              <li>Espaciado correcto</li>
+              <li>Jerarquía visual</li>
+              <li>Colores accesibles</li>
+              <li>Layout de contenido</li>
+            </ul>
+
+            <div class="project__technologies">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Tipografía</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="skills" id="habilidades">
+      <div class="skills__container">
+        <h2 class="skills__title">Mis Habilidades</h2>
+
+        <div class="skills__list">
+          <div class="skill">
+            <h4 class="skill__name">HTML5 & Semántica</h4>
+            <div class="skill__bar">
+              <div class="skill__progress skill__progress--html"></div>
+            </div>
+            <span class="skill__percentage">70%</span>
+          </div>
+
+          <div class="skill">
+            <h4 class="skill__name">CSS & Diseño</h4>
+            <div class="skill__bar">
+              <div class="skill__progress skill__progress--css"></div>
+            </div>
+            <span class="skill__percentage">50%</span>
+          </div>
+
+          <div class="skill">
+            <h4 class="skill__name">JavaScript</h4>
+            <div class="skill__bar">
+              <div class="skill__progress skill__progress--js"></div>
+            </div>
+            <span class="skill__percentage">50%</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+      <div class="contact__container">
+        <h2 class="contact__title">¿Te gustaría conectar?</h2>
+        <p class="contact__description">
+          ¡¡En la siguiente seccion te dejo los enlaces de mi contacto !!
+        </p>
+
+        <div class="contact__methods">
+          <div class="contact__method">
+            <h3 class="contact__method-title">📧 Email Personal</h3>
+            <a href="mailto:@ejemplo.com" class="contact__link">
+              leonardogutierrez846@gmail.com
+            </a>
+          </div>
+
+          <div class="contact__method">
+            <h3 class="contact__method-title">📧 Email trabajo</h3>
+            <a href="mailto:@ejemplo.com" class="contact__link">
+              leonardo.gutierrez@ids.com.mx
+            </a>
+          </div>
+
+          <div class="contact__method">
+            <h3 class="contact__method-title"> ⓕ  Facebook</h3>
+            <a href="" class="contact__link">
+              @_leonardo_gutierrez_
+            </a>
+          </div>
+        </div>
+
+        <a href="#" class="button button--primary button--large">
+          📄 Descargar CV (PDF)
+        </a>
+
+        <form action="#" method="post"> 
+            <div>
+                <label for="nombre">Nombre:</label> 
+                <input id="nombre" type="text" name="Nombre"> 
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div>
+                <label for="mensaje">Mensaje:</label>
+                <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+        </form> 
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container">
+      <nav class="footer__nav">
+        <a href="#inicio" class="footer__link">Inicio</a>
+        <a href="#sobre-mi" class="footer__link">Sobre mí</a>
+        <a href="#proyectos" class="footer__link">Proyectos</a>
+        <a href="#habilidades" class="footer__link">Habilidades</a>
+        <a href="#contacto" class="footer__link">Contacto</a>
+      </nav>
+
+      <p class="footer__copyright">
+        © 2026 Nombre y domicio reservados - Proyecto 01 - Portfolio Personal
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
